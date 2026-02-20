@@ -11,4 +11,4 @@ router = APIRouter()
 @router.get("/healthcheck")
 async def healthcheck() -> Dict[str, str]:
     """Return the API status."""
-    return {"status": "OK", "timestamp": datetime.now(timezone.utc).isoformat()}
+    return {"status": "OK-from-ryan", "timestamp": datetime.now(timezone.utc).isoformat()}
